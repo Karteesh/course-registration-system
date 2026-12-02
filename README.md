@@ -75,6 +75,14 @@ The sample course offering is configured in `main.py`.
 
 Sample learners are also defined in `main.py`.
 
+## GitHub Actions
+
+GitHub Actions automatically runs the Python tests whenever code is pushed or a pull request is created.
+
+- Installs Python and project dependencies.
+- Runs tests using `pytest`.
+- Shows the test results in the GitHub Actions tab.
+
 ## Design
 
 Refer to `DESIGN.md` for architecture, business rules, assumptions, and concurrency details.
